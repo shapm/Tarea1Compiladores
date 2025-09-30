@@ -1,5 +1,4 @@
-// Implementacion de una pila (STACK) con politica LIFO
-// Nombres de funciones en ingles, comentarios en espanol
+// Pila (STACK) con politica LIFO (Last In First Out)
 
 pub struct Stack<T> {
     items: Vec<T>,
