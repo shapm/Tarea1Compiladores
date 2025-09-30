@@ -1,4 +1,5 @@
 ### Tarea 1 - Estructuras de Datos en Rust
+Elaborado por Roberto Santos Moisés - A00823311
 
 Este proyecto implementa y demuestra tres estructuras clasicas:
 
@@ -61,3 +62,7 @@ cargo test
 
 - `Stack` y `Queue` delegan en `Vec` / `VecDeque`, por lo que `push`/`pop` (Stack) y `enqueue`/`dequeue` (Queue) son O(1).
 - `OrderedDictionary` preserva el orden de insercion; las operaciones `get`/`insert` usan `HashMap` (O(1) promedio). La operacion `remove` es O(n) porque se preserva el orden al borrar del `Vec` de claves.
+
+### Atribución
+- Las pruebas unitarias fueron generadas utilizando gpt-5
+- Auto sugerencias generadas con Cursor
